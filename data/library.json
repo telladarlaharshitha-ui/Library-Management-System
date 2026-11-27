@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Wings of fire",
+    "author": "A.P.JAbdul Kalam",
+    "isbn": "9876543210",
+    "status": "Available",
+    "issuedTo": ""
+  },
+  {
+    "title": "Harry Poter",
+    "author": "J.K.Rowling",
+    "isbn": "1234567890",
+    "status": "Issued",
+    "issuedTo": "Harshitha"
+  }
+]
